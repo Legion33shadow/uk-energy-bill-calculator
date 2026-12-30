@@ -2,13 +2,13 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Calculate your exact electricity and gas bill under the Ofgem Q2 2026 price cap. Quarterly breakdown, savings tips and smart meter comparison included.">
+<meta name="description" content="Historical illustration at the Ofgem April–June 2026 Great Britain average direct-debit rates. Not a current bill or tariff quote.">
 <meta name="keywords" content="UK energy bill calculator 2026, Ofgem price cap estimator, electricity gas bill estimate, how much is my energy bill">
 <meta name="robots" content="index,follow">
-<meta property="og:title" content="UK Energy Bill Calculator 2026 — Ofgem Price Cap Estimator">
-<meta property="og:description" content="Calculate your exact electricity and gas bill under the Ofgem Q2 2026 price cap. Quarterly breakdown, savings tips and smart meter comparison included.">
+<meta property="og:title" content="UK Energy Bill Calculator — Historic Q2 2026 Ofgem Rates">
+<meta property="og:description" content="Historical illustration at the Ofgem April–June 2026 Great Britain average direct-debit rates. Not a current bill or tariff quote.">
 <link rel="canonical" href="https://legion33shadow.github.io/uk-energy-bill-calculator/">
-<title>UK Energy Bill Calculator 2026 — Ofgem Price Cap Estimator</title>
+<title>UK Energy Bill Calculator — Historic Q2 2026 Ofgem Rates</title>
 <style>
 :root{--p:#2563eb;--d:#1e40af;--g:#16a34a;--o:#ea580c;--bg:#f8fafc;--card:#fff;--t:#1e293b;--s:#64748b;--b:#e2e8f0}
 *{box-sizing:border-box;margin:0;padding:0}
@@ -54,16 +54,16 @@ footer{text-align:center;padding:1.5rem;color:var(--s);font-size:.78rem;border-t
 </head>
 <body>
 <header>
-<h1>UK Energy Bill Calculator 2026 — Ofgem Price Cap Estimator</h1>
-<p>Calculate your exact electricity and gas bill under the Ofgem Q2 2026 price cap. Quarterly breakdown, savings tips and smart meter comparison included.</p>
-<div style="margin-top:.6rem"><span class="badge">⚡ Ofgem Q2 2026</span><span class="badge">🇬🇧 UK</span><span class="badge">💡 Savings tips</span><span class="badge">📊 Quarterly breakdown</span></div>
+<h1>UK Energy Bill Calculator — Historic Q2 2026 Ofgem Rates</h1>
+<p>Historical illustration at the Ofgem April–June 2026 Great Britain average direct-debit rates. Not a current bill or tariff quote.</p>
+<div style="margin-top:.6rem"><span class="badge">⚡ Historical Q2 2026</span><span class="badge">🇬🇧 Great Britain</span><span class="badge">💡 Savings tips</span><span class="badge">📊 Seasonal illustration</span></div>
 </header>
 <div class="ads"></div>
 <div class="container">
 
 <div class="card">
-<h2>⚡ UK Energy Bill Estimator 2026 (Ofgem Price Cap)</h2>
-<div class="info">📌 Ofgem Price Cap Q2 2026: £1,849/year typical household · Gas: 6.99p/kWh · Elec: 24.50p/kWh · Standing charge: 61p/day (gas) + 53p/day (elec)</div>
+<h2>⚡ Historical Q2 2026 Energy Cost Illustration</h2>
+<div class="info">📌 Historical 1 April–30 June 2026 only. Ofgem Great Britain average standard-variable direct-debit rates, VAT included: electricity 24.67p/kWh, gas 5.74p/kWh, standing charges 57.21p/day electricity + 29.09p/day gas. Ofgem typical annualised figure £1,641. Actual prices vary by region and payment method. This illustration assumes both supplies are connected (standing charges apply even with zero consumption); it does not estimate a current tariff.</div>
 <div class="row2">
 <div><label>Household size</label>
 <select id="uk_size" onchange="calcUK()">
@@ -81,10 +81,10 @@ footer{text-align:center;padding:1.5rem;color:var(--s);font-size:.78rem;border-t
 </select></div>
 </div>
 <div class="row2">
-<div><label>Electricity usage (kWh/year) — or leave blank</label>
-<input type="number" id="uk_elec" placeholder="3100" oninput="calcUK()"></div>
-<div><label>Gas usage (kWh/year) — or leave blank</label>
-<input type="number" id="uk_gas" placeholder="12000" oninput="calcUK()"></div>
+<div><label>Electricity usage (kWh/year) — actual value, or leave blank to estimate</label>
+<input type="number" min="0" step="any" id="uk_elec" placeholder="3100" oninput="calcUK()"></div>
+<div><label>Gas usage (kWh/year) — actual value, or leave blank to estimate</label>
+<input type="number" min="0" step="any" id="uk_gas" placeholder="12000" oninput="calcUK()"></div>
 </div>
 <label>EPC rating</label>
 <select id="uk_epc" onchange="calcUK()">
@@ -94,7 +94,7 @@ footer{text-align:center;padding:1.5rem;color:var(--s);font-size:.78rem;border-t
   <option value="1.2">E (below average)</option>
   <option value="1.5">F/G (inefficient)</option>
 </select>
-<button class="primary" onclick="calcUK()">Calculate my bill</button>
+<button class="primary" onclick="calcUK()">Calculate historical illustration</button>
 <div class="result" id="res_uk">
   <div class="big" id="val_uk"></div>
   <div class="sub" id="sub_uk"></div>
@@ -115,22 +115,22 @@ footer{text-align:center;padding:1.5rem;color:var(--s);font-size:.78rem;border-t
 <span class="chip grn" style="margin-left:auto">£70/person</span></div>
 <div style="display:flex;align-items:center;gap:.7rem;padding:.6rem;border-bottom:1px solid #e2e8f0">
 <span style="font-size:1.2rem">🏷️</span>
-<div><strong style="font-size:.85rem">Switch to a fixed tariff now</strong><div style="font-size:.78rem;color:#64748b">Q3 2026 cap may rise. Lock in rates before July.</div></div>
+<div><strong style="font-size:.85rem">Compare fixed and variable tariffs</strong><div style="font-size:.78rem;color:#64748b">Compare current quotes directly with your supplier; this historical estimate cannot recommend a tariff.</div></div>
 <span class="chip org" style="margin-left:auto">Variable</span></div>
 <div style="display:flex;align-items:center;gap:.7rem;padding:.6rem">
 <span style="font-size:1.2rem">🔌</span>
-<div><strong style="font-size:.85rem">Smart meter + off-peak tariff</strong><div style="font-size:.78rem;color:#64748b">Octopus Agile/Go can save £200-400/year.</div></div>
-<span class="chip grn" style="margin-left:auto">£200-400</span></div>
+<div><strong style="font-size:.85rem">Smart meter + off-peak tariff</strong><div style="font-size:.78rem;color:#64748b">Savings depend on the current quote and your usage.</div></div>
+<span class="chip grn" style="margin-left:auto">Variable</span></div>
 </div>
 </div>
 
 <div class="card">
-<h2>📅 Quarterly breakdown</h2>
-<div id="quarters_uk" style="display:none">
+<h2>📅 Seasonal illustration (not actual quarterly tariffs)</h2>
+<p>Illustrative allocation of the 365-day value at fixed Q2 rates (31/22/17/30%). Not a record or forecast of prices or quarterly bills.</p><div id="quarters_uk" style="display:none">
 <div class="row2">
-<div style="text-align:center;padding:.8rem;background:#eff6ff;border-radius:8px"><div style="font-size:.75rem;color:#64748b;font-weight:700">Q1 (Jan-Mar) — Coldest</div><div style="font-size:1.3rem;font-weight:800;color:#2563eb" id="q1_uk">—</div></div>
+<div style="text-align:center;padding:.8rem;background:#eff6ff;border-radius:8px"><div style="font-size:.75rem;color:#64748b;font-weight:700">Q1 (Jan-Mar)</div><div style="font-size:1.3rem;font-weight:800;color:#2563eb" id="q1_uk">—</div></div>
 <div style="text-align:center;padding:.8rem;background:#eff6ff;border-radius:8px"><div style="font-size:.75rem;color:#64748b;font-weight:700">Q2 (Apr-Jun)</div><div style="font-size:1.3rem;font-weight:800;color:#2563eb" id="q2_uk">—</div></div>
-<div style="text-align:center;padding:.8rem;background:#eff6ff;border-radius:8px"><div style="font-size:.75rem;color:#64748b;font-weight:700">Q3 (Jul-Sep) — Lowest</div><div style="font-size:1.3rem;font-weight:800;color:#2563eb" id="q3_uk">—</div></div>
+<div style="text-align:center;padding:.8rem;background:#eff6ff;border-radius:8px"><div style="font-size:.75rem;color:#64748b;font-weight:700">Q3 (Jul-Sep)</div><div style="font-size:1.3rem;font-weight:800;color:#2563eb" id="q3_uk">—</div></div>
 <div style="text-align:center;padding:.8rem;background:#eff6ff;border-radius:8px"><div style="font-size:.75rem;color:#64748b;font-weight:700">Q4 (Oct-Dec)</div><div style="font-size:1.3rem;font-weight:800;color:#2563eb" id="q4_uk">—</div></div>
 </div>
 </div>
@@ -140,28 +140,39 @@ footer{text-align:center;padding:1.5rem;color:var(--s);font-size:.78rem;border-t
 const ELEC_BASE={1:1800,2:2700,3:3100,4:3600,5:4500};
 const GAS_BASE={1:5500,2:9000,3:12000,4:15000,5:18000};
 const HOME_MULT={flat:0.7,terraced:0.85,semi:1.0,detached:1.2};
-const OFGEM={elecUnit:0.2450,gasUnit:0.0699,elecStanding:0.53,gasStanding:0.61};
+const OFGEM={elecUnit:0.2467,gasUnit:0.0574,elecStanding:0.5721,gasStanding:0.2909}; // £/kWh, £/day; GB Direct Debit Q2 2026
 function calcUK(){
   const size=document.getElementById('uk_size').value;
   const home=document.getElementById('uk_home').value;
   const epc=+document.getElementById('uk_epc').value;
   const mult=HOME_MULT[home]||1.0;
-  const elecIn=+document.getElementById('uk_elec').value;
-  const gasIn=+document.getElementById('uk_gas').value;
-  const elec=(elecIn||ELEC_BASE[size]||3100)*mult*epc;
-  const gas=(gasIn||GAS_BASE[size]||12000)*mult*epc;
+  const elecField=document.getElementById('uk_elec');
+  const gasField=document.getElementById('uk_gas');
+  const elecIn=elecField.value.trim();
+  const gasIn=gasField.value.trim();
+  const invalid=(field,v)=>((field.validity && field.validity.badInput) || (v!=='' && (!Number.isFinite(Number(v)) || Number(v)<0)));
+  if(invalid(elecField,elecIn)||invalid(gasField,gasIn)){
+    document.getElementById('val_uk').textContent='Enter non-negative finite annual kWh';
+    document.getElementById('sub_uk').textContent='';
+    document.getElementById('brk_uk').textContent='';
+    document.getElementById('res_uk').className='result show warn';
+    document.getElementById('quarters_uk').style.display='none';
+    return;
+  }
+  const elec=elecIn===''?(ELEC_BASE[size]||3100)*mult*epc:Number(elecIn);
+  const gas=gasIn===''?(GAS_BASE[size]||12000)*mult*epc:Number(gasIn);
   const elecBill=elec*OFGEM.elecUnit+OFGEM.elecStanding*365;
   const gasBill=gas*OFGEM.gasUnit+OFGEM.gasStanding*365;
   const total=Math.round(elecBill+gasBill);
   const monthly=Math.round(total/12);
   const f=v=>'£'+Math.round(v).toLocaleString();
-  document.getElementById('val_uk').textContent=f(total)+'/year';
-  document.getElementById('sub_uk').textContent='Estimated at Ofgem Q2 2026 price cap rates';
+  document.getElementById('val_uk').textContent=f(total)+'/365 days (annualised)';
+  document.getElementById('sub_uk').textContent='Historical Q2 2026 average direct-debit rates held constant for 365 days; not a current bill';
   document.getElementById('brk_uk').innerHTML=
-    'Electricity: '+f(elecBill)+' ('+Math.round(elec)+' kWh × 24.50p + standing)'+
-    ' · Gas: '+f(gasBill)+' ('+Math.round(gas)+' kWh × 6.99p + standing)'+
-    ' · Monthly direct debit: '+f(monthly)+
-    ' · vs average household: '+f(total-1849);
+    'Electricity: '+f(elecBill)+' ('+Math.round(elec)+' kWh × 24.67p + standing)'+
+    ' · Gas: '+f(gasBill)+' ('+Math.round(gas)+' kWh × 5.74p + standing)'+
+    ' · Monthly equivalent: '+f(monthly)+
+    ' · vs Ofgem Q2 typical benchmark: '+f(total-1641);
   document.getElementById('res_uk').className='result show '+(total>2200?'warn':'');
   document.getElementById('q1_uk').textContent=f(total*0.31);
   document.getElementById('q2_uk').textContent=f(total*0.22);
@@ -173,23 +184,22 @@ window.onload=calcUK;
 </script>
 <div class="card" style="background:#f8fafc;border-style:dashed">
 <p style="font-size:.82rem;color:#64748b;text-align:center;line-height:1.7">
-⚠️ Tous les calculs sont des estimations basées sur les règles de 2026.
-Consultez un professionnel pour des décisions importantes. Mis à jour: 2026-04-28</p>
+Historical illustration only: rates effective 1 April–30 June 2026, averaged across Great Britain for standard variable direct debit, VAT included. Actual tariffs depend on region, payment method and contract. Standing charges multiplied by 365; no current quarter or actual annual tariff forecast.</p>
 </div>
 </div>
 <div class="ads"></div>
 <footer>
-<p>© 2026 UK Energy Bill Calculator 2026 — Ofgem Price Cap Estimator · https://legion33shadow.github.io/uk-energy-bill-calculator</p>
+<p>© 2026 UK Energy Bill Calculator — Historic Q2 2026 Ofgem Rates · https://legion33shadow.github.io/uk-energy-bill-calculator</p>
 <p style="margin-top:.3rem;font-size:.75rem">Outil gratuit · Informations indicatives uniquement</p>
 </footer>
 <!-- LEGION-SOURCES-START -->
 <section id="official-sources" style="font-size:.85em;border-top:1px solid #ccc;margin-top:2em;padding:1em 0;color:#444">
-  <h2 style="font-size:1em">Official sources & verification</h2>
-  <p>Legal basis: <strong>Ofgem Default Tariff Cap Statutory Provisions</strong> (2026).</p>
+  <h2 style="font-size:1em">Official historical rates</h2>
+  <p>Source: Ofgem publication of 25 February 2026 for rates effective 1 April to 30 June 2026.</p>
   <ul>
-      <li><a href="https://www.ofgem.gov.uk/energy-price-cap" rel="noopener noreferrer">https://www.ofgem.gov.uk/energy-price-cap</a></li>
+      <li><a href="https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-april-and-30-june-2026" rel="noopener noreferrer">https://www.ofgem.gov.uk/news/changes-energy-price-cap-between-1-april-and-30-june-2026</a></li>
   </ul>
-  <p>Parameters verified 2026-09-27 · machine-readable: <a href="params.json">params.json</a> · signed registry: <a href="https://api.legion-api.com/thresholds">legion-api.com/thresholds</a></p>
+  <p>Historical source values listed above; no independent signature verification or current tariff verification is claimed.</p>
 </section>
 <!-- LEGION-SOURCES-END -->
 </body></html>
